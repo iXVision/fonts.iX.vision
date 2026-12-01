@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>fonts.ix.vision</title>
+    <meta name="description" content="Test and compare typefaces - self-hosted." />
+    <meta name="theme-color" content="#0a0e15" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/logo.png" />
+    <link rel="stylesheet" href="fonts.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="theme.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="fonts.ix.vision - home">
+        <svg class="brand-logo" viewBox="72 114 368 284" aria-hidden="true">
+          <defs>
+            <mask id="logo-m" maskUnits="userSpaceOnUse" x="-100" y="-100" width="700" height="700">
+              <rect x="-100" y="-100" width="700" height="700" fill="#fff" />
+              <polygon points="105.7,228 173.7,228 283.8,400 215.8,400" fill="#000" stroke="#000" stroke-width="18" />
+            </mask>
+          </defs>
+          <g transform="translate(35.5,-9.0)">
+            <g class="logo-soft">
+              <polygon points="140.0,130 208.0,130 380.8,400 312.8,400" />
+              <polygon points="330,130 398,130 192,400 124,400" mask="url(#logo-m)" />
+            </g>
+            <g class="logo-accent">
+              <polygon points="105.7,228 173.7,228 283.8,400 215.8,400" />
+              <polygon points="43.0,130 111.0,130 137.9,172 69.9,172" />
+            </g>
+          </g>
+        </svg>
+        <span class="brand-name"><b>fonts</b><span>.ix.vision</span></span>
+      </a>
+
+      <nav class="tabs" role="tablist" aria-label="View">
+        <button role="tab" data-view="compare" aria-selected="true">Compare</button>
+        <button role="tab" data-view="detail" aria-selected="false">Detail</button>
+        <button role="tab" data-view="pair" aria-selected="false">Pairing</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="icon-btn only-mobile" id="toggle-panel" aria-label="Settings" aria-expanded="false">
+          <svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" /><circle cx="16" cy="7" r="2" /><circle cx="10" cy="17" r="2" /></svg>
+        </button>
+        <button class="icon-btn" id="share" aria-label="Copy link to this view" title="Copy link to this view">
+          <svg viewBox="0 0 24 24"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1" /><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1" /></svg>
+        </button>
+        <button class="icon-btn" id="toggle-theme" aria-label="Theme: System" title="Theme: System">
+          <svg class="i-system" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2" /><path d="M8 20h8M12 16v4" /></svg>
+          <svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>
+          <svg class="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" /></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="panel" id="panel" aria-label="Settings">
+        <section class="panel-section">
+          <div class="panel-head">
+            <h2>Text</h2>
+          </div>
+          <textarea id="text" rows="3" spellcheck="false"></textarea>
+          <div class="chips" id="presets"></div>
+        </section>
+
+        <section class="panel-section">
+          <div class="panel-head">
+            <h2>Typography</h2>
+            <button class="link-btn" id="reset">Reset</button>
+          </div>
+          <div class="control" data-ctl="size">
+            <label for="size">Size</label><output></output>
+            <input type="range" id="size" min="8" max="200" step="1" />
+            <div class="quick" id="size-presets">
+              <button data-v="16" title="16 px">Text</button>
+              <button data-v="32" title="32 px">Title</button>
+              <button data-v="72" title="72 px">Display</button>
+            </div>
+          </div>
+          <div class="control" data-ctl="weight">
+            <label for="weight">Weight</label><output></output>
+            <input type="range" id="weight" min="100" max="900" step="1" />
+          </div>
+          <div class="row">
+            <span class="row-label">Style</span>
+            <div class="seg" id="italic">
+              <button data-v="normal">Normal</button>
+              <button data-v="italic"><i>Italic</i></button>
+            </div>
+          </div>
+
+          <details class="more" id="more">
+            <summary>More options</summary>
+          <div class="control" data-ctl="leading">
+            <label for="leading">Line height</label><output></output>
+            <input type="range" id="leading" min="0.8" max="2.4" step="0.05" />
+          </div>
+          <div class="control" data-ctl="tracking">
+            <label for="tracking">Letter spacing</label><output></output>
+            <input type="range" id="tracking" min="-0.1" max="0.4" step="0.005" />
+          </div>
+          <div class="control" data-ctl="width">
+            <label for="width">Width <small>wdth</small></label><output></output>
+            <input type="range" id="width" min="75" max="100" step="1" />
+          </div>
+          <div class="row">
+            <span class="row-label">Case</span>
+            <div class="seg" id="transform">
+              <button data-v="none" title="Original">Aa</button>
+              <button data-v="uppercase" title="Uppercase">AA</button>
+              <button data-v="lowercase" title="Lowercase">aa</button>
+              <button data-v="capitalize" title="Capitalize">Ab</button>
+            </div>
+          </div>
+          <div class="row">
+            <span class="row-label">Align</span>
+            <div class="seg" id="align">
+              <button data-v="left" title="Left"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 10h10M4 14h16M4 18h10" /></svg></button>
+              <button data-v="center" title="Center"><svg viewBox="0 0 24 24"><path d="M4 6h16M7 10h10M4 14h16M7 18h10" /></svg></button>
+              <button data-v="right" title="Right"><svg viewBox="0 0 24 24"><path d="M4 6h16M10 10h10M4 14h16M10 18h10" /></svg></button>
+            </div>
+          </div>
+          <div class="row">
+            <span class="row-label">Colors</span>
+            <div class="colors">
+              <label class="swatch" title="Text color"><input type="color" id="fg" /><span>Text</span></label>
+              <label class="swatch" title="Background"><input type="color" id="bg" /><span>Background</span></label>
+              <button class="link-btn" id="reset-colors">Auto</button>
+            </div>
+          </div>
+          </details>
+        </section>
+
+        <section class="panel-section">
+          <div class="panel-head">
+            <h2>Fonts <span class="count" id="font-count"></span></h2>
+            <button class="link-btn" id="toggle-all">All</button>
+          </div>
+          <input type="search" id="font-search" placeholder="Filter …" autocomplete="off" />
+          <ul class="font-list" id="font-list"></ul>
+        </section>
+
+        <footer class="panel-foot">
+          <a href="licenses.html">Licenses</a>
+        </footer>
+      </aside>
+
+      <main class="stage" id="stage">
+        <section class="view" id="view-compare" data-view="compare">
+          <div class="view-bar">
+            <p class="view-title">All fonts with your text. Click into any preview to type right there.</p>
+            <div class="seg small" id="columns">
+              <button data-v="1" title="List"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" /></svg></button>
+              <button data-v="2" title="Grid"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1" /><rect x="13" y="4" width="7" height="7" rx="1" /><rect x="4" y="13" width="7" height="7" rx="1" /><rect x="13" y="13" width="7" height="7" rx="1" /></svg></button>
+            </div>
+          </div>
+          <div class="cards" id="cards"></div>
+        </section>
+
+        <section class="view" id="view-detail" data-view="detail" hidden></section>
+        <section class="view" id="view-pair" data-view="pair" hidden></section>
+      </main>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script id="font-data" type="application/json">
+      /*FONT_DATA*/
+    </script>
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
