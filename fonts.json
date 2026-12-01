@@ -1,0 +1,334 @@
+{
+  "generatedAt": "2026-12-01T11:20:38.626Z",
+  "fonts": [
+    {
+      "family": "Barlow",
+      "slug": "barlow",
+      "source": "google",
+      "category": "Sans Serif",
+      "designers": [
+        "Jeremy Tribby"
+      ],
+      "variable": false,
+      "axes": [],
+      "weight": {
+        "min": 100,
+        "max": 900
+      },
+      "weights": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800,
+        900
+      ],
+      "italic": true,
+      "subsets": [
+        "latin-ext",
+        "latin"
+      ],
+      "files": 36,
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "fonts/barlow/LICENSE.txt"
+      }
+    },
+    {
+      "family": "Instrument Sans",
+      "slug": "instrument-sans",
+      "source": "google",
+      "category": "Sans Serif",
+      "designers": [
+        "Rodrigo Fuenzalida",
+        "Jordan Egstad"
+      ],
+      "variable": true,
+      "axes": [
+        {
+          "tag": "wdth",
+          "min": 75,
+          "max": 100,
+          "default": 100
+        },
+        {
+          "tag": "wght",
+          "min": 400,
+          "max": 700,
+          "default": 400
+        }
+      ],
+      "weight": {
+        "min": 400,
+        "max": 700
+      },
+      "weights": null,
+      "italic": true,
+      "subsets": [
+        "latin-ext",
+        "latin"
+      ],
+      "files": 4,
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "fonts/instrument-sans/LICENSE.txt"
+      }
+    },
+    {
+      "family": "Montserrat",
+      "slug": "montserrat",
+      "source": "google",
+      "category": "Sans Serif",
+      "designers": [
+        "Julieta Ulanovsky",
+        "Sol Matas",
+        "Juan Pablo del Peral",
+        "Jacques Le Bailly"
+      ],
+      "variable": true,
+      "axes": [
+        {
+          "tag": "wght",
+          "min": 100,
+          "max": 900,
+          "default": 400
+        }
+      ],
+      "weight": {
+        "min": 100,
+        "max": 900
+      },
+      "weights": null,
+      "italic": true,
+      "subsets": [
+        "latin-ext",
+        "latin"
+      ],
+      "files": 4,
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "fonts/montserrat/LICENSE.txt"
+      }
+    },
+    {
+      "family": "Open Sans",
+      "slug": "open-sans",
+      "source": "google",
+      "category": "Sans Serif",
+      "designers": [
+        "Steve Matteson"
+      ],
+      "variable": true,
+      "axes": [
+        {
+          "tag": "wdth",
+          "min": 75,
+          "max": 100,
+          "default": 100
+        },
+        {
+          "tag": "wght",
+          "min": 300,
+          "max": 800,
+          "default": 400
+        }
+      ],
+      "weight": {
+        "min": 300,
+        "max": 800
+      },
+      "weights": null,
+      "italic": true,
+      "subsets": [
+        "latin-ext",
+        "latin"
+      ],
+      "files": 4,
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "fonts/open-sans/LICENSE.txt"
+      }
+    },
+    {
+      "family": "Parkinsans",
+      "slug": "parkinsans",
+      "source": "google",
+      "category": "Sans Serif",
+      "designers": [
+        "Red Stone"
+      ],
+      "variable": true,
+      "axes": [
+        {
+          "tag": "wght",
+          "min": 300,
+          "max": 800,
+          "default": 400
+        }
+      ],
+      "weight": {
+        "min": 300,
+        "max": 800
+      },
+      "weights": null,
+      "italic": false,
+      "subsets": [
+        "latin-ext",
+        "latin"
+      ],
+      "files": 2,
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "fonts/parkinsans/LICENSE.txt"
+      }
+    },
+    {
+      "family": "Roboto",
+      "slug": "roboto",
+      "source": "google",
+      "category": "Sans Serif",
+      "designers": [
+        "Christian Robertson",
+        "ParaType",
+        "Font Bureau"
+      ],
+      "variable": true,
+      "axes": [
+        {
+          "tag": "wdth",
+          "min": 75,
+          "max": 100,
+          "default": 100
+        },
+        {
+          "tag": "wght",
+          "min": 100,
+          "max": 900,
+          "default": 400
+        }
+      ],
+      "weight": {
+        "min": 100,
+        "max": 900
+      },
+      "weights": null,
+      "italic": true,
+      "subsets": [
+        "latin-ext",
+        "latin"
+      ],
+      "files": 4,
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "fonts/roboto/LICENSE.txt"
+      }
+    },
+    {
+      "family": "Source Code Pro",
+      "slug": "source-code-pro",
+      "source": "google",
+      "category": "Monospace",
+      "designers": [
+        "Paul D. Hunt"
+      ],
+      "variable": true,
+      "axes": [
+        {
+          "tag": "wght",
+          "min": 200,
+          "max": 900,
+          "default": 400
+        }
+      ],
+      "weight": {
+        "min": 200,
+        "max": 900
+      },
+      "weights": null,
+      "italic": true,
+      "subsets": [
+        "latin-ext",
+        "latin"
+      ],
+      "files": 4,
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "fonts/source-code-pro/LICENSE.txt"
+      }
+    },
+    {
+      "family": "Space Grotesk",
+      "slug": "space-grotesk",
+      "source": "google",
+      "category": "Sans Serif",
+      "designers": [
+        "Florian Karsten"
+      ],
+      "variable": true,
+      "axes": [
+        {
+          "tag": "wght",
+          "min": 300,
+          "max": 700,
+          "default": 400
+        }
+      ],
+      "weight": {
+        "min": 300,
+        "max": 700
+      },
+      "weights": null,
+      "italic": false,
+      "subsets": [
+        "latin-ext",
+        "latin"
+      ],
+      "files": 2,
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "fonts/space-grotesk/LICENSE.txt"
+      }
+    },
+    {
+      "family": "Staatliches",
+      "slug": "staatliches",
+      "source": "google",
+      "category": "Display",
+      "designers": [
+        "Brian LaRossa",
+        "Erica Carras"
+      ],
+      "variable": false,
+      "axes": [],
+      "weight": {
+        "min": 400,
+        "max": 400
+      },
+      "weights": [
+        400
+      ],
+      "italic": false,
+      "subsets": [
+        "latin-ext",
+        "latin"
+      ],
+      "files": 2,
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "fonts/staatliches/LICENSE.txt"
+      }
+    }
+  ]
+}
